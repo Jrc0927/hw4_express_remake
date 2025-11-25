@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Functional &amp; Modern · History of Programming Languages</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/nav", { page }) %>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>Graphic of Haskell Logo</h2>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="Haskell logo">
+          <figcaption>Haskell logo, representing functional programming.</figcaption>
+        </figure>
+      </section>
+
+      <section class="card">
+        <h2>Functional Ideas &amp; Modern Trends</h2>
+        <p>Functional programming emphasizes immutable data and pure functions. Modern languages blend paradigms for safety and productivity.</p>
+      </section>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Lisp (1958)</h3>
+          <p>Lisp, an acronym for "List Processor," is a family of programming languages known for its distinctive syntax and powerful features. 
+              It was created in 1958 by John McCarthy at MIT, making it the second-oldest high-level programming language still in widespread use.</p>
+        </article>
+
+        <article class="card">
+          <h3>Haskell (1990)</h3>
+          <p>Purely functional with lazy evaluation and strong static typing.
+              It is renowned for its strong, static type system based on Hindley–Milner type inference, with type classes being a key innovation for handling overloading.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Modern: Python, JavaScript, Rust, Go</h3>
+          <p>Multi-paradigm scripting (Python/JS) and systems languages (Rust/Go) reflect today’s needs for safety, concurrency, and simplicity.</p>
+          <details>
+            <summary>Why it matters</summary>
+            <p>Combining paradigms helps teams balance performance, safety, and developer experience.</p>
+          </details>
+        </article>
+      </div>
+
+      <section class="card">
+        <h2>References (Functional &amp; Modern)</h2>
+        <ul class="small">
+          <li><a href="https://www.researchgate.net/publication/221501761_A_history_of_Haskell_Being_lazy_with_class" target="_blank">“A History of Haskell: Being Lazy With Class” — Hudak et al.</a></li>
+          <li><a href="http://www-formal.stanford.edu/jmc/recursive.pdf" target="_blank">“Recursive Functions of Symbolic Expressions” — John McCarthy</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <%- include("partials/footer", { now }) %>
+</body>
+</html>

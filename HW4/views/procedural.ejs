@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Procedural Era · History of Programming Languages</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/nav", { page }) %>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>Graphic of C Programming Language Logo</h2>  
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" alt="C programming language logo">
+          <figcaption>C programming language logo (procedural era).</figcaption>
+        </figure>
+      </section>
+
+      <section class="card">
+        <h2>Procedural Programming</h2>
+        <p>Procedural programming is a programming paradigm (style of writing software) based on the idea of organizing code into procedures, also called functions, subroutines, or routines. These procedures contain a sequence of steps that are executed in order — like a recipe.
+          Some key ideas of procedural programming include: Step-by-step execution, variables and data, control structures, focus on actions, and procedures/functions.
+        </p>
+      </section>
+
+      <div class="grid">
+        <article class="card">
+          <h3>C (1972)</h3>
+          <p>Systems language designed at Bell Labs by Dennis Ritchie; portable and close to hardware.</p>
+          <details>
+            <summary>Influence</summary>
+            <p>C inspired C++, C#, Java, Objective-C, Rust (via safety focus), and Go (via simplicity).</p>
+          </details>
+        </article>
+
+        <article class="card">
+          <h3>Pascal (1970)</h3>
+          <p>Designed by Niklaus Wirth with emphasis on clarity and teaching structured programming.</p>
+        </article>
+
+        <article class="card">
+          <h3>Fortran &amp; COBOL</h3>
+          <p>Among the earliest high-level languages: scientific computing (Fortran) and business processing (COBOL).</p>
+        </article>
+      </div>
+
+      <section class="card">
+        <h2>References (Procedural)</h2>
+        <ul class="small">
+          <li><a href="https://www.bell-labs.com/usr/dmr/www/chist.html" target="_blank">“The Development of the C Language” — Dennis Ritchie</a></li>
+          <li><a href="http://pascal.hansotten.com/niklaus-wirth/" target="_blank">“The Programming Language Pascal” — Niklaus Wirth</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <%- include("partials/footer", { now }) %>
+</body>
+</html>

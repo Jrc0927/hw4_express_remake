@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Object-Oriented · History of Programming Languages</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/nav", { page }) %>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>Graphic of Duke, the Java Mascot</h2>
+        <figure>
+          <img src="/img/Duke_Wave.png" alt="Duke, the Java mascot">
+          <figcaption>Duke (Java mascot), representing popular OOP languages.</figcaption>
+        </figure>
+      </section>
+
+      <section class="card">
+        <h2>Object-Oriented Programming (OOP)</h2>
+        <p>OOP models software as interacting objects. Core ideas include encapsulation, inheritance, and polymorphism.</p>
+      </section>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Smalltalk (1970s)</h3>
+          <p>Pure OOP language from Xerox PARC; pioneered graphical environments and message passing.</p>
+        </article>
+
+        <article class="card">
+          <h3>C++ (1985)</h3>
+          <p>Added objects to C, enabling generic and systems programming with OOP.</p>
+        </article>
+
+        <article class="card">
+          <h3>Java (1995)</h3>
+          <p>“Write once, run anywhere” via the JVM; popularized garbage-collection and strong standard libraries.</p>
+        </article>
+      </div>
+
+      <section class="card">
+        <h2>References (OOP)</h2>
+        <ul class="small">
+          <li><a href="https://dl.acm.org/doi/10.5555/273" target="_blank">“Smalltalk-80: The Language and Its Implementation” — Goldberg &amp; Robson</a></li>
+          <li><a href="https://chenweixiang.github.io/docs/The_C++_Programming_Language_4th_Edition_Bjarne_Stroustrup.pdf" target="_blank">“The C++ Programming Language” — Bjarne Stroustrup</a></li>
+          <li><a href="https://docs.oracle.com/javase/specs/" target="_blank">“The Java Language Specification” — James Gosling et al.</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <%- include("partials/footer", { now }) %>
+</body>
+</html>

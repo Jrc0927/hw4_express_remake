@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title || "History of Programming Languages" %></title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="site-title">History of Programming Languages</h1>
+      <p class="site-subtitle">Express app showing data from a Node package + Wikipedia API</p>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container">
+      <a href="/" <%= page==="intro" ? 'aria-current="page"' : '' %>>Introduction</a>
+      <a href="/procedural" <%= page==="procedural" ? 'aria-current="page"' : '' %>>Procedural Era</a>
+      <a href="/oop" <%= page==="oop" ? 'aria-current="page"' : '' %>>Object-Oriented</a>
+      <a href="/functional-modern" <%= page==="functional" ? 'aria-current="page"' : '' %>>Functional & Modern</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <%- body %>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container small">
+      <p>&copy; 2025 History of Programming Languages — CST 336 HW1 (Express)</p>
+      <p>Node package: <code>simple-icons</code> • Web API: Wikipedia REST</p>
+    </div>
+  </footer>
+</body>
+</html>

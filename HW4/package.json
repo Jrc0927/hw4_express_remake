@@ -1,0 +1,17 @@
+{
+  "name": "cst336-hw4-express",
+  "version": "1.0.0",
+  "description": "History of Programming Languages - Express version",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.19.2",
+    "moment": "^2.30.1",
+    "node-fetch": "^3.3.2"
+  }
+}
+

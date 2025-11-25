@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduction · History of Programming Languages</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/nav", { page }) %>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>What is a Programming Language?</h2>
+        <p>A programming language is a formal, structured way of giving instructions to a computer so that it can perform tasks—such as calculations, data processing, or controlling hardware. It acts as a bridge between human thinking and machine execution.</p>
+        <p>This mini-site traces key milestones from early assembly to the rise of procedural, object-oriented, and functional styles.</p>
+      </section>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Early Days: Machine &amp; Assembly (1940s–1950s)</h3>
+          <p>Programs were written directly in numeric opcodes or simple mnemonics. Abstraction was minimal, but performance was maximal.</p>
+          <details>
+            <summary>See more</summary>
+            <ul>
+              <li><time datetime="1951">1951</time>: UNIVAC assemblers</li>
+              <li><time datetime="1954">1954</time>: FORTRAN begins at IBM</li>
+              <li><time datetime="1959">1959</time>: COBOL targets business data processing</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="card">
+          <h3>High-Level Languages (1960s–1970s)</h3>
+          <p>ALGOL influenced structured programming; C (1972) enabled systems software with portable efficiency.</p>
+          <details>
+            <summary>See more</summary>
+            <p>Pascal (1970) emphasized teaching; C’s design impacted countless successors.</p>
+          </details>
+        </article>
+
+        <article class="card">
+          <h3>Paradigms Emerge (1980s–1990s)</h3>
+          <p>OOP popularized modeling with objects (Smalltalk, C++, Java). Functional ideas matured (ML, Haskell).</p>
+          <details>
+            <summary>See more</summary>
+            <p>Scripting languages like Python (1991) and JavaScript (1995) broadened accessibility and web uses.</p>
+          </details>
+        </article>
+      </div>
+
+      <section class="card">
+        <h2>Figures</h2>
+        <figure>
+          <img src="/img/Dennis_Ritchie_2011.jpg" alt="Dennis Ritchie" width="260">
+          <figcaption>Dennis Ritchie, co-creator of C and Unix. Dennis Ritchie en 2011.</figcaption>
+        </figure>
+      </section>
+
+      <section class="card">
+        <h2>Key Terms</h2>
+        <p><strong>Compiler</strong> — translates source code into machine code. <strong>Interpreter</strong> — executes source (or bytecode) directly.</p>
+      </section>
+
+      <!-- Web API content -->
+      <section class="card">
+        <h2>Programming Quote (from Web API)</h2>
+        <p><em><%= quote.text %></em></p>
+        <% if (quote.author) { %>
+          <p class="small">— <%= quote.author %></p>
+        <% } %>
+      </section>
+
+      <section class="card">
+        <h2>References (Intro)</h2>
+        <ul class="small">
+          <li><a href="https://www.bell-labs.com/usr/dmr/www/chist.html" target="_blank" rel="noopener">“The Development of the C Language,” Dennis M. Ritchie</a></li>
+          <li><a href="https://dl.acm.org/doi/book/10.1145/800025" target="_blank" rel="noopener">“History of Programming Languages,” ACM</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <%- include("partials/footer", { now }) %>
+</body>
+</html>
+

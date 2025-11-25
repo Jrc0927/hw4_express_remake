@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About This Project · History of Programming Languages</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/nav", { page }) %>
+
+  <main>
+    <div class="container">
+
+      <section class="card">
+        <h2>About This Project</h2>
+        <p>This website was originally created as a static HTML/CSS project for CST336 and then rebuilt using Express. It explores the history of programming languages through four main pages: Introduction, Procedural, Object-Oriented, and Functional &amp; Modern trends.</p>
+      </section>
+
+      <section class="card">
+        <h2>Technologies Used</h2>
+        <ul>
+          <li><strong>Node.js &amp; Express:</strong> Handles routing and HTTP requests.</li>
+          <li><strong>EJS Templates:</strong> Renders dynamic pages with partials for the header, navigation, and footer.</li>
+          <li><strong>Moment.js (Node Package):</strong> Formats and displays the current date and time in the footer.</li>
+          <li><strong>Web API (Programming Joke API):</strong> Fetches a programming-related quote/joke on the home page.</li>
+          <li><strong>External CSS:</strong> Reuses the styling from the original site.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+  <h2>Resources & Links</h2>
+  <p>Below is a summary of the references used across the four main topic pages.</p>
+
+  <h3>Introduction</h3>
+  <ul class="small">
+    <li>
+      <a href="https://www.bell-labs.com/usr/dmr/www/chist.html" target="_blank" rel="noopener">
+        “The Development of the C Language” — Dennis M. Ritchie
+      </a>
+    </li>
+    <li>
+      <a href="https://dl.acm.org/doi/book/10.1145/800025" target="_blank" rel="noopener">
+        “History of Programming Languages” (HOPL), ACM
+      </a>
+    </li>
+  </ul>
+
+  <h3>Procedural Programming</h3>
+  <ul class="small">
+    <li>
+      <a href="https://www.bell-labs.com/usr/dmr/www/chist.html" target="_blank" rel="noopener">
+        “The Development of the C Language” — Dennis Ritchie
+      </a>
+    </li>
+    <li>
+      <a href="http://pascal.hansotten.com/niklaus-wirth/" target="_blank" rel="noopener">
+        “The Programming Language Pascal” — Niklaus Wirth
+      </a>
+    </li>
+  </ul>
+
+  <h3>Object-Oriented Programming</h3>
+  <ul class="small">
+    <li>
+      <a href="https://dl.acm.org/doi/10.5555/273" target="_blank" rel="noopener">
+        “Smalltalk-80: The Language and Its Implementation”
+      </a>
+    </li>
+    <li>
+      <a href="https://chenweixiang.github.io/docs/The_C++_Programming_Language_4th_Edition_Bjarne_Stroustrup.pdf"
+         target="_blank" rel="noopener">
+        “The C++ Programming Language” — Bjarne Stroustrup
+      </a>
+    </li>
+    <li>
+      <a href="https://docs.oracle.com/javase/specs/" target="_blank" rel="noopener">
+        “The Java Language Specification”
+      </a>
+    </li>
+  </ul>
+
+  <h3>Functional & Modern</h3>
+  <ul class="small">
+    <li>
+      <a href="https://www.researchgate.net/publication/221501761_A_history_of_Haskell_Being_lazy_with_class"
+         target="_blank" rel="noopener">
+        “A History of Haskell: Being Lazy With Class”
+      </a>
+    </li>
+    <li>
+      <a href="http://www-formal.stanford.edu/jmc/recursive.pdf" target="_blank" rel="noopener">
+        “Recursive Functions of Symbolic Expressions” — John McCarthy
+      </a>
+    </li>
+  </ul>
+</section>
+
+    </div>
+  </main>
+
+  <%- include("partials/footer", { now }) %>
+</body>
+</html>
